@@ -25,7 +25,7 @@ app.use(helmet());
 app.use(compression());
 app.use(cors({
   origin: "*",
-  credentials: true
+  // credentials: true
 }));
 app.use((req, res, next) => {
   res.setHeader("Cross-Origin-Resource-Policy", "cross-origin");
